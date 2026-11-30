@@ -17,7 +17,7 @@ con un Pull Request antes de que el atacante vuelva.
 3. Todo se resuelve con Git: ramas, merge, historial y Pull Requests.
 4. No borres ramas del remoto: son las pistas de tus compañeros.
 5. Las misiones están en los **Issues**. Ve en orden y marca la checklist de cada una.
-6. Gana quien abra primero el PR con la clave completa y correcta (ver misión final).
+6. Es un reto **de toda la clase**: no hay ganador. Si alguien se atasca, ayudadle (con pistas, sin darle la solución).
 
 ## Empieza aquí
 
